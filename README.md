@@ -10,16 +10,16 @@ LTspice Software
 A BJT is a three terminal, two-junction semiconductor device in which the conduction is due to both the charge carriers. Hence it is a bipolar device. BJT is classified into two types - NPN and PNP. A PNP transistor consists of two P type regions with a layer of N type in between, while in an NPN transistor a layer of P is sandwiched between two N type regions. The transistor consists of three terminals emitter, collector and base. The emitter layer is the source of the charge carriers and it is heavily doped with moderate cross-sectional area. The collector collects the charge carriers and hence moderate doping and large cross sectional area. The base region acts a path for the movement of the charge carriers. In order to reduce the recombination of holes and electrons, the base region is lightly doped and is of hollow cross sectional area. Normally the transistor operates with the EB junction forward biased.
 
 ## Procedure:
-# Input Characteristics
+### Input Characteristics
 i) Connect the circuit as per the circuit diagram.
 ii) Set VCE to a particular value and vary VBE in regular intervals of steps and note down the corresponding IB reading. Repeat the above procedure for different values of VCE.
 iii) Plot the graph: VBE vs IB for a constant VCE.
-# Output Characteristics
+### Output Characteristics
 i) Connect the circuit as per the circuit diagram.
 ii) Set IB and vary VCE in regular intervals of steps and note down the corresponding IC reading. Repeat the above procedure for different values of IB.
 iii) Plot the graph: VCE vs IC for a constant IB.
 
-## simulation result:
+## Simulation result:
 <img width="443" height="798" alt="image" src="https://github.com/user-attachments/assets/685ec823-cd2c-4a6c-9b78-98113d8bd1b0" />
 
 ## Result:
